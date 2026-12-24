@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Company Search</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:wght@600&display=swap">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Company Search</h1>
+        <input id="q" type="search" autocomplete="off" spellcheck="false" aria-label="Search companies"
+            placeholder="Name, old name or company number" autofocus>
+        <div class="filters">
+            <select id="state" aria-label="State">
+                <option value="">All states</option>
+            </select>
+            <select id="status" aria-label="Status">
+                <option value="">All statuses</option>
+            </select>
+            <button id="reset" type="button">Reset</button>
+        </div>
+    </header>
+    <main>
+        <p id="summary" role="status">Loading companies…</p>
+        <label id="picker" hidden>Choose companies.csv <input id="file" type="file" accept=".csv"></label>
+        <ol id="results"></ol>
+        <button id="more" type="button" hidden>Show more</button>
+    </main>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/7.0.0/fuse.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
