@@ -3,7 +3,7 @@
 A static B2B company search application built over a 600-company dataset for CAs, lawyers, and business owners, designed to find records even when queries contain spelling mistakes, stale company names, or mistyped CINs.
 
 ## Links
-- **Live Page:** https://bhumika899.github.io/fileSure/ *(update if deployed to a different host)*
+- **Live Page:** https://bhumika899.github.io/fileSure/
 - **GitHub Repository:** https://github.com/Bhumika899/fileSure
 - **AI Chats:**
   - Share link: `https://claude.ai/share/e79a1410-dbf3-4a70-b3c6-ad171f3e2205`
