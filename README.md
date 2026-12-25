@@ -6,7 +6,7 @@ A static B2B company search application built over a 600-company dataset for CAs
 - **Live Page:** https://bhumika899.github.io/fileSure/
 - **GitHub Repository:** https://github.com/Bhumika899/fileSure
 - **AI Chats:**
-  - Share link (may redirect to sign-in in incognito): https://claude.ai/share/e79a1410-dbf3-4a70-b3c6-ad171f3e2205
+  - Share link :https://claude.ai/share/e79a1410-dbf3-4a70-b3c6-ad171f3e2205
   - Full exported chat: ./ai-chats/Claude_Companies-CSV-summary_20261225-1515.md
 - **Walkthrough Video:** https://www.loom.com/share/b9798141edc340f99792b27904a58ceb
 
