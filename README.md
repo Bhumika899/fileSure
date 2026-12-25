@@ -8,7 +8,7 @@ A static B2B company search application built over a 600-company dataset for CAs
 - **AI Chats:**
   - Share link: `https://claude.ai/share/e79a1410-dbf3-4a70-b3c6-ad171f3e2205`
   - Full exported chat(s): `./ai-chats/`
-- **Walkthrough Video (<10 min):** `TODO: add video link after recording`
+- **Walkthrough Video :** `https://www.loom.com/share/b9798141edc340f99792b27904a58ceb`
 
 ## What It Does
 - Searches across **600 companies** by current name, previous/old name, or company number (CIN).
@@ -22,6 +22,6 @@ A static B2B company search application built over a 600-company dataset for CAs
 - `styles.css` (or `style.css`) — Layout, typography, status pills, and responsive rules
 - `app.js` — CSV loading, search/ranking, filtering, disambiguation, and guardrails
 - `companies.csv` — 600-company dataset
-- `ai-chats/` — Unedited exported AI conversation files (PDF/Markdown)
+- `ai-chats/` — Unedited exported AI conversation files 
 - `README.md` — Project overview, links, and notes
 
